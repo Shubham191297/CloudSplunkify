@@ -1,0 +1,15 @@
+Started by user [8mha:////4FbVKXwIDi8mq0PRQm9RjP+R25v+UiK6WIRRFmZ9FUZXAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzBEgZe/dLi1CL94ozSpIzEXADy8PKLwgAAAA==[0mShubham Thapliyal
+Running as SYSTEM
+Building in workspace /var/jenkins_home/workspace/build_stack
+[build_stack] $ /bin/sh -xe /tmp/jenkins1123030898750398545.sh
++ echo Hello World. Building your stack
+Hello World. Building your stack
++ echo Built stack shubham in aws region: us-east-1 with below details:
+Built stack shubham in aws region: us-east-1 with below details:
++ echo CM of instanceType t2.large
+CM of instanceType t2.large
++ echo IDX of instanceType t2.medium
+IDX of instanceType t2.medium
++ echo SH of instanceType t3.medium
+SH of instanceType t3.medium
+Finished: SUCCESS

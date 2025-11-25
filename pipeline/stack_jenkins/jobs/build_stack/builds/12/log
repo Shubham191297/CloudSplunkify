@@ -1,0 +1,21 @@
+Started by user [8mha:////4FbVKXwIDi8mq0PRQm9RjP+R25v+UiK6WIRRFmZ9FUZXAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzBEgZe/dLi1CL94ozSpIzEXADy8PKLwgAAAA==[0mShubham Thapliyal
+Running as SYSTEM
+Building in workspace /var/jenkins_home/workspace/build_stack
+[8mha:////4OWBKnuACcjeeAegNJUkZ5iMwYYJeIuUv0/iWcKObg0TAAAAqh+LCAAAAAAAAP9b85aBtbiIQSujNKU4P0+vIKc0PTOvWC8xrzgzOT8nv0gvMbkkEyjhCKb88ktSdwVsu2efuqidiYHRh4EDIu2ZUsIg5JOVWJaon5OYl64fXFKUmZduXVHEIAU1ODk/rzg/J1XPGUKDDGKAAEYmBoaKghIGFXMLS0tTY2ML3RQLQwNdE8s0E11Lk0Qgy8LYyDgtKcUwxTINAC1EygWvAAAA[0m[build_stack] $ /bin/sh -xe /tmp/jenkins15120298570139319404.sh
++ echo Hello World. Building your stack
+Hello World. Building your stack
++ echo Built stack shubham in aws region: us-east-1 with below details:
+Built stack shubham in aws region: us-east-1 with below details:
++ echo CM of instanceType t2.medium
+CM of instanceType t2.medium
++ echo IDX of instanceType t2.medium
+IDX of instanceType t2.medium
++ echo SH of instanceType t2.medium
+SH of instanceType t2.medium
++ echo -e \033[31mThis is RED text\033[0m
+-e [31mThis is RED text[0m
++ echo -e \033[32mThis is GREEN text\033[0m
+-e [32mThis is GREEN text[0m
++ echo -e \033[34mThis is BLUE text\033[0m
+-e [34mThis is BLUE text[0m
+Finished: SUCCESS

@@ -1,0 +1,41 @@
+glpat-LYadRr85SJYSZO-HMPPCcm86MQp1Omdrb3BvCw.01.120a7s5rv
+
+curl --method POST --header "PRIVATE-TOKEN: glpat-LYadRr85SJYSZO-HMPPCcm86MQp1Omdrb3BvCw.01.120a7s5rv" --url "https://gitlab.com/api/v4/projects?search=stack-automation&membership=true" --data '{ "message": "Hello world" }' | json_pp
+
+curl --request POST \
+ --header 'PRIVATE-TOKEN: glpat-LYadRr85SJYSZO-HMPPCcm86MQp1Omdrb3BvCw.01.120a7s5rv' \
+ --header "Content-Type: application/json" \
+ --data '{"branch": "main", "author_email": "thapliyalshubham8@gmail.com", "author_name": "Shubham Thapliyal", "content": "{\n \"message\": \"hello\",\n \"data\": \"world\"\n}", "commit_message": "Created the new stack for you!"}' \
+ --url "https://www.gitlab.com/api/v4/projects/72554803/repository/files/stack.txt"
+
+curl --request PUT \
+ --header "PRIVATE-TOKEN: glpat-LYadRr85SJYSZO-HMPPCcm86MQp1Omdrb3BvCw.01.120a7s5rv" \
+ --header "Content-Type: application/json" \
+ --data '{
+"branch": "main",
+"commit_message": "Updated stack.txt file",
+"author_email": "thapliyalshubham8@gmail.com",
+"author_name": "Angu Thapliyal",
+"content": "my stack definition file for angu"
+}' \
+ "https://gitlab.com/api/v4/projects/72554803/repository/files/stack.txt"
+
+ngrok
+
+7PUF48XTZP
+5VXWQM6KX4
+JEZXPC8R5P
+4TMPZJ7C6Q
+XWYA5VWR7B
+QYAP4GKK84
+4YRF3CZE4Y
+8FTQNW2UAW
+5ZGU4J3KHQ
+D7R7SXW9HJ
+
+
+Jenkins token
+112bb3a392b8b5dcd2354b158f2d0fdedf
+
+puppet api key
+e752e07c5387ae29af408b26f72a3fe51ec7658c25adf278a6289b2f1a357d61

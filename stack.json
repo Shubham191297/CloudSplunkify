@@ -1,0 +1,24 @@
+{
+  "spec": {
+    "accessRules": {},
+    "account": "test",
+    "cloud": "AWS",
+    "clusterMaster": {
+      "instanceType": "t2.small"
+    },
+    "apps": [],
+    "customerType": "Dev",
+    "features": {},
+    "indexerCluster": {
+      "count": 3,
+      "instanceType": "t3.medium"
+    },
+    "region": "us-east-1",
+    "searchHeads": [
+      {
+        "instanceType": "t3.medium",
+        "name": "sh1"
+      }
+    ]
+  }
+}

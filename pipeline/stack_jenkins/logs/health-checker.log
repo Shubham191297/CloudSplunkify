@@ -1,0 +1,6 @@
+Starting health checks at Mon Sep 22 12:21:09 UTC 2025
+Health check results at Mon Sep 22 12:21:09 UTC 2025:
+ * disk-space: Result{isHealthy=true, duration=0, timestamp=2025-09-22T12:21:09.631Z}
+ * plugins: Result{isHealthy=true, message=No failed plugins, duration=0, timestamp=2025-09-22T12:21:09.631Z}
+ * temporary-space: Result{isHealthy=true, duration=0, timestamp=2025-09-22T12:21:09.631Z}
+ * thread-deadlock: Result{isHealthy=true, duration=0, timestamp=2025-09-22T12:21:09.631Z}

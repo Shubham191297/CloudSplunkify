@@ -1,0 +1,17 @@
+Started by user [8mha:////4FbVKXwIDi8mq0PRQm9RjP+R25v+UiK6WIRRFmZ9FUZXAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzBEgZe/dLi1CL94ozSpIzEXADy8PKLwgAAAA==[0mShubham Thapliyal
+Running as SYSTEM
+Building in workspace /var/jenkins_home/workspace/build_stack
+[8mha:////4Cg8V8qWpjS/81yvmEuJ7uICmiZALxXCho/EBxkNVrOIAAAAqx+LCAAAAAAAAP9b85aBtbiIQSujNKU4P0+vIKc0PTOvWC8xrzgzOT8nv0gvMbkkEyjhCKb88ktSdwVsu2efuqidiYHRh4EDIu2ZUsIg5JOVWJaon5OYl64fXFKUmZduXVHEIAU1ODk/rzg/J1XPGUKDDGKAAEYmBoaKghIGFcMUEzOTREsDXWNDSzNdk2SzZF0LSyNL3VRLw+QkQ4NkwzSjZAB9l1Z4rwAAAA==[0m[build_stack] $ /bin/sh -xe /tmp/jenkins2433979901484947379.sh
++ echo Hello World. Building your stack
+Hello World. Building your stack
++ echo Built stack shubham in AWS region us-east-1 with below details:
+Built stack shubham in AWS region us-east-1 with below details:
++ echo CM of instanceType t2.small
+CM of instanceType t2.small
++ echo IDX of instanceType t3.medium
+IDX of instanceType t3.medium
++ echo SH of instanceType t3.medium
+SH of instanceType t3.medium
++ echo Number of indexers 3
+Number of indexers 3
+Finished: SUCCESS
